@@ -1,4 +1,4 @@
-{% set version = '0.3.6' %}
+{% set version = "0.3.7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/PubMedWordcloud_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/PubMedWordcloud/PubMedWordcloud_{{ version }}.tar.gz
-  sha256: 824f619b6e2bdc807a7bc4cba7ddaef06db8f342a3b7c8b3bec72a92af0bd7f1
+  sha256: 3d62f96aae4791538aafa3461623d9b148ff62ed90517b91cb65028427c9664a
 
 build:
-  number: 5
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
