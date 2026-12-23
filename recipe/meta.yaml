@@ -3,7 +3,7 @@
 
 package:
   name: r-pubmedwordcloud
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3d62f96aae4791538aafa3461623d9b148ff62ed90517b91cb65028427c9664a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
